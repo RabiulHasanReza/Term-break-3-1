@@ -1,0 +1,10 @@
+{
+  "description": "Discover destinations, plan trips, and find travel inspiration with an easy-to-use resource for travelers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
